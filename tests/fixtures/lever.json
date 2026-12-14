@@ -1,0 +1,32 @@
+[
+ {
+  "id": "abc",
+  "text": "AI Solutions Engineer",
+  "categories": {
+   "location": "Madrid",
+   "commitment": "Full-time"
+  },
+  "workplaceType": "remote",
+  "hostedUrl": "https://jobs.lever.co/x/abc",
+  "descriptionPlain": "Build AI automations.",
+  "lists": [
+   {
+    "text": "Requirements",
+    "content": "<li>Python</li><li>APIs</li>"
+   }
+  ],
+  "additionalPlain": "",
+  "createdAt": 1765000000000
+ },
+ {
+  "id": "def",
+  "text": "AI Engineer",
+  "categories": {
+   "location": "Barcelona"
+  },
+  "workplaceType": "on-site",
+  "hostedUrl": "https://jobs.lever.co/x/def",
+  "descriptionPlain": "LLM work on site.",
+  "createdAt": 1765000000000
+ }
+]

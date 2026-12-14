@@ -1,0 +1,50 @@
+# Copia este fichero a config.toml y ajústalo a ti.
+
+[perfil]
+cv = "perfil/cv.md"                       # tu CV en texto (Markdown)
+# Tu razón para buscar estos puestos, con tus palabras. La carta la usa tal cual.
+motivo = "Quiero dedicarme a la IA aplicada y trabajar en remoto."
+
+[busqueda]
+# Una oferta pasa si alguna de estas palabras está en el título o la descripción.
+incluir = ["AI", "IA", "LLM", "machine learning", "inteligencia artificial", "agents", "agentes",
+           "forward deployed", "solutions engineer", "automation", "automatización", "predictive maintenance"]
+# Y no pasa si el título tiene alguna de estas.
+excluir_titulo = ["Senior Staff", "Principal", "Director", "Head of", "VP", "Intern"]
+solo_remoto = true
+# Ubicaciones aceptables para una oferta remota.
+ubicaciones_validas = ["spain", "españa", "espana", "madrid", "barcelona", "valencia",
+                       "europe", "emea", "eu", "worldwide", "anywhere", "global"]
+max_ofertas_por_ejecucion = 25            # tope de ofertas nuevas que se evalúan (controla el gasto)
+
+[ia]
+modelo_evaluar = "claude-haiku-5-5"       # barato: lee muchas ofertas
+modelo_redactar = "claude-sonnet-5-5"     # mejor escritura: solo para las que pasan el umbral
+umbral_carta = 60                         # puntuación mínima para escribir carta
+# Para estimar el gasto: € por millón de tokens [entrada, salida]. Rellénalo con los precios actuales.
+precios_eur_por_millon = {}
+
+# ── Fuentes: solo APIs públicas ─────────────────────────────────────────────
+# greenhouse / lever / ashby: tableros de empleo de empresas concretas (el id sale de su web de empleo).
+[[fuentes]]
+tipo = "greenhouse"
+empresa = "Anthropic"
+id = "anthropic"
+
+[[fuentes]]
+tipo = "ashby"
+empresa = "ElevenLabs"
+id = "elevenlabs"
+
+# [[fuentes]]
+# tipo = "lever"
+# empresa = "Mi empresa"
+# id = "miempresa"                        # de jobs.lever.co/miempresa
+
+# Portales de empleo remoto con API pública
+[[fuentes]]
+tipo = "remotive"
+busqueda = "AI"
+
+[[fuentes]]
+tipo = "arbeitnow"

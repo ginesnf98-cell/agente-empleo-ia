@@ -1,0 +1,43 @@
+{
+ "jobs": [
+  {
+   "id": "u1",
+   "title": "Senior Staff ML Engineer",
+   "location": "United Kingdom",
+   "secondaryLocations": [
+    {
+     "location": "Madrid"
+    }
+   ],
+   "isListed": true,
+   "isRemote": true,
+   "jobUrl": "https://jobs.ashbyhq.com/x/u1",
+   "descriptionHtml": "<p>LLM</p>",
+   "publishedAt": "2026-10-07T19:11:45+00:00"
+  },
+  {
+   "id": "u2",
+   "title": "Agents Engineer",
+   "location": "United Kingdom",
+   "secondaryLocations": [
+    {
+     "location": "Spain"
+    }
+   ],
+   "isListed": true,
+   "isRemote": true,
+   "jobUrl": "https://jobs.ashbyhq.com/x/u2",
+   "descriptionPlain": "Deploy voice agents with LLM.",
+   "publishedAt": "2026-10-07T19:11:45+00:00"
+  },
+  {
+   "id": "u3",
+   "title": "Hidden",
+   "location": "Spain",
+   "isListed": false,
+   "isRemote": true,
+   "jobUrl": "x",
+   "descriptionPlain": "AI"
+  }
+ ]
+}

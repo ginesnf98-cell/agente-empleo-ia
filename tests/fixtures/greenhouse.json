@@ -1,0 +1,24 @@
+{
+ "jobs": [
+  {
+   "id": 1,
+   "title": "Forward Deployed Engineer, Applied AI",
+   "absolute_url": "https://job-boards.greenhouse.io/x/jobs/1",
+   "location": {
+    "name": "Remote - EMEA"
+   },
+   "updated_at": "2026-12-10T10:00:00-05:00",
+   "content": "&lt;p&gt;You will deploy &lt;strong&gt;LLM&lt;/strong&gt; agents with customers.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Python&lt;/li&gt;&lt;li&gt;Prompt engineering&lt;/li&gt;&lt;/ul&gt;"
+  },
+  {
+   "id": 2,
+   "title": "Revenue Accountant",
+   "absolute_url": "https://job-boards.greenhouse.io/x/jobs/2",
+   "location": {
+    "name": "San Francisco, CA"
+   },
+   "updated_at": "2026-12-10T10:00:00-05:00",
+   "content": "&lt;p&gt;Accounting.&lt;/p&gt;"
+  }
+ ]
+}

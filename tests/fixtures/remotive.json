@@ -1,0 +1,22 @@
+{
+ "jobs": [
+  {
+   "id": 10,
+   "url": "https://remotive.com/x/10",
+   "title": "Prompt Engineer",
+   "company_name": "Acme",
+   "candidate_required_location": "USA only",
+   "description": "<p>LLM prompts</p>",
+   "publication_date": "2026-12-01T00:00:00"
+  },
+  {
+   "id": 11,
+   "url": "https://remotive.com/x/11",
+   "title": "Applied AI Engineer",
+   "company_name": "Beta",
+   "candidate_required_location": "Europe",
+   "description": "<p>Agents with Claude</p>",
+   "publication_date": "2026-12-01T00:00:00"
+  }
+ ]
+}

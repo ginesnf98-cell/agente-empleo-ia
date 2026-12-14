@@ -1,0 +1,24 @@
+{
+ "data": [
+  {
+   "slug": "ml-ops-berlin",
+   "company_name": "Gamma",
+   "title": "MLOps Engineer",
+   "description": "<p>machine learning pipelines</p>",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/ml",
+   "location": "Berlin",
+   "created_at": 1765000000
+  },
+  {
+   "slug": "agents-remote",
+   "company_name": "Beta",
+   "title": "Applied AI Engineer",
+   "description": "<p>duplicate of remotive</p>",
+   "remote": true,
+   "url": "https://www.arbeitnow.com/jobs/ag",
+   "location": "Remote, EU",
+   "created_at": 1765000000
+  }
+ ]
+}
