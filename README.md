@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/portada.png" width="100%" alt="agente-empleo-ia: una página de ofertas con las que encajan rodeadas en rojo y su puntuación; el botón Solicitar lo pulsas tú"></p>
+
 # agente-empleo-ia
 
 **Un agente con Claude que busca ofertas de IA en remoto, valora cuánto encajan con tu CV y te deja un borrador de carta para cada una. No envía nada: tú revisas y pulsas «Solicitar».**
